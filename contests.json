@@ -1,6 +1,6 @@
 [
     {
-        "id": "baba6e16699140b4acbc99e39d0914f9",
+        "id": "413d93b4edfc4c5290740c4bc021186d",
         "platform": "Codeforces",
         "title": "Educational Codeforces Round 198 (Rated for Div. 2)",
         "url": "https://codeforces.com/contests/2308",
@@ -8,7 +8,7 @@
         "duration": 7200
     },
     {
-        "id": "2055f5182d4f4004931115a67cd6cbe6",
+        "id": "71a2e817360243a5b65dd3fbf4e2c566",
         "platform": "Codeforces",
         "title": "Codeforces Round 1145 (Div. 2)",
         "url": "https://codeforces.com/contests/2307",
@@ -16,7 +16,7 @@
         "duration": 7200
     },
     {
-        "id": "4fa4e2a026114a3487eb166bd577b8ee",
+        "id": "477677f38c03421dae23f4e69f699c2f",
         "platform": "Codeforces",
         "title": "Hello 2027",
         "url": "https://codeforces.com/contests/2306",
@@ -24,7 +24,7 @@
         "duration": 10800
     },
     {
-        "id": "b250afbd2b044d2e9cbf4143896c8d17",
+        "id": "29401a590f1f482ca28a896d0cb77873",
         "platform": "LeetCode",
         "title": "Biweekly Contest 200",
         "url": "https://leetcode.com/contest/biweekly-contest-200",
@@ -32,7 +32,7 @@
         "duration": 5400
     },
     {
-        "id": "92dea648bb874f219db8da547d5cc6b8",
+        "id": "b8f3b99376ad45f7aacb221c5956c0ca",
         "platform": "LeetCode",
         "title": "Weekly Contest 536",
         "url": "https://leetcode.com/contest/weekly-contest-536",
@@ -40,7 +40,7 @@
         "duration": 5400
     },
     {
-        "id": "18cb46119a4b4ce78e18cf7d6f63198f",
+        "id": "550ef308cbb84ea5ba627b962aec3b40",
         "platform": "LeetCode",
         "title": "Weekly Contest 535",
         "url": "https://leetcode.com/contest/weekly-contest-535",
@@ -48,7 +48,7 @@
         "duration": 5400
     },
     {
-        "id": "010e8ab45b894f0999bad0516b63af46",
+        "id": "d1246cedfbe447718946ad09ad8ef0bb",
         "platform": "LeetCode",
         "title": "Biweekly Contest 199",
         "url": "https://leetcode.com/contest/biweekly-contest-199",
@@ -56,7 +56,7 @@
         "duration": 5400
     },
     {
-        "id": "35ef03ecd36142a39a9f5e58174d50fe",
+        "id": "79e972c1e9a044b9a95a12dbcbf3893f",
         "platform": "AtCoder",
         "title": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
         "url": "https://atcoder.jp/contests/abc491",
@@ -64,7 +64,7 @@
         "duration": 6000
     },
     {
-        "id": "a083f24144a74cd9b77919cdeff0a125",
+        "id": "490155db305040f6ac975f04833d13f5",
         "platform": "AtCoder",
         "title": "AtCoder Heuristic Contest 077",
         "url": "https://atcoder.jp/contests/ahc077",
@@ -72,7 +72,7 @@
         "duration": 14400
     },
     {
-        "id": "30f32ef1fdc14551a7636da3b571cae9",
+        "id": "847827fa501c49f9be69094d6f923430",
         "platform": "AtCoder",
         "title": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
         "url": "https://atcoder.jp/contests/abc492",
@@ -80,7 +80,7 @@
         "duration": 6000
     },
     {
-        "id": "75b41b98b00f456fbd21e40af63578c0",
+        "id": "daf97dccf0b740ec937f2f980a16c77c",
         "platform": "AtCoder",
         "title": "ALGO ARTIS Programming Contest 2027 January\uff08AtCoder Regular Contest-- 235\uff09",
         "url": "https://atcoder.jp/contests/arc235",
@@ -88,7 +88,7 @@
         "duration": 7200
     },
     {
-        "id": "5bec096b113b492ebe98fd59545fa024",
+        "id": "f1a961f018704a0ca953a425ed68d545",
         "platform": "AtCoder",
         "title": "AAL Contest 002: Interactive 24",
         "url": "https://atcoder.jp/contests/aalc002",
@@ -96,7 +96,7 @@
         "duration": 21600
     },
     {
-        "id": "4aa061f20ea54b8bacab28cf2f6b3c7c",
+        "id": "4cc3b010862a494a8c9a5e7b54fd13cb",
         "platform": "AtCoder",
         "title": "AtCoder Grand Contest 082",
         "url": "https://atcoder.jp/contests/agc082",
@@ -104,7 +104,7 @@
         "duration": 10800
     },
     {
-        "id": "f19cb4a15aa5433b924b00f176b8bee7",
+        "id": "e2b71e104f0045d987acb9051e49a940",
         "platform": "AtCoder",
         "title": "AtCoder Grand Contest 083",
         "url": "https://atcoder.jp/contests/agc083",
@@ -112,7 +112,7 @@
         "duration": 10800
     },
     {
-        "id": "bb8015ef083a48089f130928dbf295e9",
+        "id": "776735a4d28047e4aa8c4b95ce5af5aa",
         "platform": "AtCoder",
         "title": "The 4th Masters Championship-qual-",
         "url": "https://atcoder.jp/contests/masters2027-qual",
